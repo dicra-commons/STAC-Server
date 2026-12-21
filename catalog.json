@@ -1,0 +1,415 @@
+{
+  "stac_version": "1.0.0",
+  "type": "Catalog",
+  "id": "stac-stac-root",
+  "title": "DICRA STAC SERVER",
+  "description": "Hierarchical catalog for DICRA vegetation products:\n- Crop Intensity\n- Bare Soil Index\n- Methane\n- Carbon Monoxide\n- Aerosol Index\n- Cloud\n- AVGWINDSPEED\n- Land Use Land Cover\n- Land Surface Temperature\n- MAXRELHUMIDITY\n- MAXTEMPERATURE\n- MINRELHUMIDITY\n- MINTEMPERATURE\n- MAXWINDSPEED\n- MAXPRESSURE\n- MINPRESSURE\n- Soil Moisture\n- Relative Wealth Index\n- Soil Moisture\n- Total Precipitation Daily\n- Sulfur Dioxide\n- Population Density\n- Population\n- Warehouses\n- Cold Storage\n- Leaf Area Index\n- Crop Stress\n- Formaldehyde\n- Crop Type\n- Cropland\n- Leaf Area Index\n- Fire Events\n- Normalized Difference Vegetation Index (NDVI)\n- Modified Normalized Difference Water Index\n- Ozone\n- Normalized Difference Moisture Index\n- Normalized Difference Vegetation Index (NDVI)\n- Nitrogen Dioxide\n- Normalized Difference Red Edge Index\n- MINWINDSPEED\n- Crop Area - Barley\n- Crop Area - Chickpea\n- Crop Area - Cotton\n- Crop Area - Groundnut\n- Crop Area - Jute\n- Crop Area - Lentil\n- Crop Area - Maize\n- Crop Area - MIllet\n- Crop Area - Mustard\n- Crop Area - Pigeonpea\n- Crop Area - Potato\n- Crop Area - Rice\n- Crop Area - Sorghum\n- Crop Area - Soybean\n- Crop Area - Wheat\n- Flooded Paddy\n- Land Surface Temperature - Day\n- Land Surface Temperature - Night\n- Avg. Rel. Humidity\n- Avg. Pressure\n- Avg. Temperature\n- Normalized Difference Water Index (NDWI)\n- Soil Adjusted Vegetation Index\n- Enhanced Vegetation Index\n- Enhanced Vegetation Index",
+  "conformsTo": [
+    "https://api.stacspec.org/v1.0.0/core",
+    "https://api.stacspec.org/v1.0.0/item-search"
+  ],
+  "links": [
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cropintensity",
+      "title": "Crop Intensity",
+      "description": "Crop intensity is a measure of how much land is devoted to agricultural production. It is calculated by dividing the total area of crops planted by the total area of land suitable for cultivation in a given region or period. Crop intensity can increase by reducing the time that land is left fallow, growing more than one crop on the same land in a year, or using irrigation to extend the cropping season. Crop intensity is an indicator of crop intensification, which aims to increase food output per unit of land area."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/bsi",
+      "title": "Bare Soil Index",
+      "description": "BSI enhances the spectral response of bare soil by contrasting visible, near-infrared, and shortwave-infrared bands. It is particularly useful for detecting fallow agricultural fields, land degradation, and urban expansion. High BSI values indicate exposed soil or built-up areas, while low values represent vegetated or water-covered surfaces. The index is sensitive to soil moisture and surface conditions."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/ch4",
+      "title": "Methane",
+      "description": "Methane is a potent greenhouse gas emitted from agriculture, wetlands, fossil fuel extraction, and waste management."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/co",
+      "title": "Carbon Monoxide",
+      "description": "CO is produced by incomplete combustion from vehicles, biomass burning, and industrial activities."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/aeri",
+      "title": "Aerosol Index",
+      "description": "It is derived from ultraviolet measurements and provides qualitative information on aerosol presence rather than exact concentration. AERI is particularly useful for identifying dust storms, wildfire smoke plumes, and major aerosol events."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cloud",
+      "title": "Cloud",
+      "description": "This variable is essential for assessing data quality, as clouds influence the accuracy of trace gas retrievals. Cloud fraction values range from 0 (clear sky) to 1 (fully cloudy)."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/avgwindspeed",
+      "title": "AVGWINDSPEED",
+      "description": "DiCRA avgwindspeed layer."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/lulc",
+      "title": "Land Use Land Cover",
+      "description": "The dataset categorizes the Earth\u2019s surface into distinct land cover classes such as vegetation, cropland, built-up areas, water bodies, forests, grasslands, and barren land. It is designed to support environmental monitoring, urban planning, agriculture, and land management applications."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/lst",
+      "title": "Land Surface Temperature",
+      "description": "It reflects how hot the ground surface would feel to the touch and differs from air temperature measured at weather stations."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/maxrelhumidity",
+      "title": "MAXRELHUMIDITY",
+      "description": "DiCRA maxrelhumidity layer."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/maxtemperature",
+      "title": "MAXTEMPERATURE",
+      "description": "DiCRA maxtemperature layer."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/minrelhumidity",
+      "title": "MINRELHUMIDITY",
+      "description": "DiCRA minrelhumidity layer."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/mintemperature",
+      "title": "MINTEMPERATURE",
+      "description": "DiCRA mintemperature layer."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/maxwindspeed",
+      "title": "MAXWINDSPEED",
+      "description": "DiCRA maxwindspeed layer."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/maxpressure",
+      "title": "MAXPRESSURE",
+      "description": "DiCRA maxpressure layer."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/minpressure",
+      "title": "MINPRESSURE",
+      "description": "DiCRA minpressure layer."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/soilmdppd",
+      "title": "Soil Moisture",
+      "description": "Soil Moisture DPPD (Positive and Negative Deviation from the Previous Decadal Period) quantifies the difference between current soil moisture conditions and the 10-year historical average for the same decadal period. Positive deviations indicate wetter-than-normal conditions and greater soil water availability, while negative deviations indicate drier-than-normal conditions that may signal moisture deficits or developing drought. The dataset supports agricultural drought monitoring, crop condition assessment, water resource management, and climate impact studies."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/rwi",
+      "title": "Relative Wealth Index",
+      "description": "The Relative Wealth Index (RWI) is a high-resolution spatial dataset that predicts the standard of living for specific geographic micro-regions (often down to a 2.4km grid) by leveraging non-traditional \"big data\" sources. Developed through a collaboration between Meta (Facebook) and organizations like the World Bank, it provides a localized estimate of how wealthy or poor an area is relative to other areas within the same country, filling critical data gaps in regions where traditional census or economic surveys are outdated or unavailable."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/soilm",
+      "title": "Soil Moisture",
+      "description": "Soil moisture from the Soil Moisture Active Passive (SMAP) mission represents the volumetric water content of the top soil layer, typically the upper 0\u20135 cm of the soil. SMAP retrieves soil moisture using L-band microwave radiometry, which is highly sensitive to soil water content and capable of penetrating through vegetation and cloud cover. The data provide consistent, global observations used for drought monitoring, agricultural assessment, hydrological modeling, flood forecasting, and climate studies."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/totprecipitation",
+      "title": "Total Precipitation Daily",
+      "description": "This variable is widely used in water resource assessment, drought and flood analysis, agriculture, and climate variability studies."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/so2",
+      "title": "Sulfur Dioxide",
+      "description": "SO\u2082 is primarily emitted from fossil fuel combustion in power plants, metal smelting, and oil refineries, as well as from volcanic eruptions."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/popdensity",
+      "title": "Population Density",
+      "description": "WorldPop produces different gridded population layers"
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/population",
+      "title": "Population",
+      "description": "WorldPop produces different gridded population layers"
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/warehouse",
+      "title": "Warehouses",
+      "description": "This dataset contains information about the details of individual warehouses maintained by the State with geo-locations, names, their address, type, capacities and other related information."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/coldstorage",
+      "title": "Cold Storage",
+      "description": "A Cold Storage Facility is a specialized infrastructure designed to create a thermally controlled environment for the preservation of perishable and temperature-sensitive goods. Unlike standard warehousing, cold storage acts as a critical link in the global \"cold chain,\" preventing the biological and chemical degradation of products that would otherwise spoil rapidly at ambient temperatures. These facilities are engineered with advanced thermal insulation\u2014typically using high-density polyurethane panels\u2014and industrial-grade refrigeration systems to maintain precise temperature ranges, spanning from chilled (0\u00b0C to 15\u00b0C for fruits, vegetables, and dairy) to frozen (-18\u00b0C to -35\u00b0C for meats, seafood, and processed foods), and even ultra-low temperature (below -60\u00b0C) for specialized pharmaceutical and laboratory grade requirements"
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/laidppd",
+      "title": "Leaf Area Index",
+      "description": "LAI DPPD (Positive and Negative Deviation from the Previous Decadal Period) represents the difference between current Leaf Area Index (LAI) values and the 10-year historical average for the corresponding decadal period. LAI is a measure of leaf area per unit ground area and is an important indicator of vegetation growth and canopy structure. Positive deviations indicate above-normal canopy development and vegetation growth, while negative deviations suggest reduced foliage, vegetation stress, harvesting activities, or seasonal decline. This dataset is valuable for crop monitoring, forest assessment, and vegetation productivity analysis."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cropstress",
+      "title": "Crop Stress",
+      "description": "Crop stress is a term that describes the negative effects of environmental factors, such as drought, heat, cold, salinity, pests, diseases, or nutrient deficiency, on crop performance. Crop stress can impair the physiological processes of crops, such as photosynthesis, respiration, transpiration, or nutrient uptake, and cause visible symptoms, such as wilting, yellowing, stunting, or necrosis. Crop stress can result in lower crop yields, poorer crop quality, or crop failure."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/hcho",
+      "title": "Formaldehyde",
+      "description": "It is a short-lived gas formed from the oxidation of volatile organic compounds (VOCs). HCHO is commonly used as a proxy for VOC emissions and photochemical activity, supporting studies of ozone formation and air quality."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/croptype",
+      "title": "Crop Type",
+      "description": "Crop types are classifications of crops that share common features or properties. Crop types can be based on various criteria, such as the length of the growing season, the amount of water needed, the type of soil suitable, the nutritional content, or the economic value. Crop types can help farmers plan their crop rotation, irrigation, fertilization, and pest management strategies."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cropland",
+      "title": "Cropland",
+      "description": "Cropland is a category of land use that refers to the land area that is cultivated for agricultural production. Cropland includes both arable land (land under temporary crops) and permanent crops (land under crops that do not need to be replanted for several years). Cropland is an important source of food, feed, and fiber for human consumption and animal husbandry."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/lai",
+      "title": "Leaf Area Index",
+      "description": "LAI quantifies vegetation structure by estimating the total leaf surface area relative to the ground area. It is a key biophysical parameter used in crop yield estimation, evapotranspiration modeling, and climate studies."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/fireevents",
+      "title": "Fire Events",
+      "description": "This is the most basic fire product in which active fires and other thermal anomalies, such as volcanoes, are identified"
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/ndvidppd",
+      "title": "Normalized Difference Vegetation Index (NDVI)",
+      "description": "NDVI DPPD (Positive and Negative Deviation from the Previous Decadal Period) represents the departure of current NDVI values from the 10-year historical average for the corresponding decadal period. NDVI is a widely used indicator of vegetation health and greenness derived from satellite observations. Positive deviations indicate greener-than-normal vegetation conditions, while negative deviations indicate reduced vegetation vigor, crop stress, drought impacts, or below-normal biomass development. This dataset supports agricultural monitoring, drought assessment, and vegetation condition analysis."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/mndwi",
+      "title": "Modified Normalized Difference Water Index",
+      "description": "MNDWI is designed to improve water body extraction by replacing the near-infrared band with shortwave-infrared in the NDWI formulation. This modification reduces noise from vegetation and urban features, making it effective for mapping rivers, lakes, wetlands, and flood extents. Positive values generally represent open water surfaces."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/o3",
+      "title": "Ozone",
+      "description": "Ozone plays a critical role in absorbing harmful ultraviolet radiation in the upper atmosphere, while near-surface ozone acts as a harmful pollutant affecting human health and vegetation."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/ndmi",
+      "title": "Normalized Difference Moisture Index",
+      "description": "NDMI is similar to NDWI but is specifically optimized for detecting moisture variations in vegetation canopies and upper soil layers. It is widely used for drought monitoring, forest fire risk assessment, and crop stress analysis. High NDMI values indicate moist conditions, while low values suggest dry or stressed vegetation."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/ndvi",
+      "title": "Normalized Difference Vegetation Index (NDVI)",
+      "description": "Healthy vegetation strongly absorbs red light for photosynthesis and reflects near-infrared radiation, producing high NDVI values. It is used to monitor crop growth, drought impacts, biomass, and seasonal vegetation dynamics. NDVI values typically range from \u22121 to +1, where higher values indicate denser and healthier vegetation."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/no2",
+      "title": "Nitrogen Dioxide",
+      "description": "It is primarily emitted from vehicles, power plants, and industrial activities."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/ndre",
+      "title": "Normalized Difference Red Edge Index",
+      "description": "It is particularly useful for monitoring crop health during later growth stages when NDVI becomes saturated. NDRE enables early detection of nutrient stress, disease, and variability in dense vegetation canopies."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/minwindspeed",
+      "title": "MINWINDSPEED",
+      "description": "DiCRA minwindspeed layer."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareabarley",
+      "title": "Crop Area - Barley",
+      "description": "Spatial distribution of barley cultivated area (ha) in South Asia, built by combining district-level crop statistics (season-wise crop area shares) with gridded land-use/cropland information. Barley is mainly a rabi (winter) cereal grown in cool, relatively dry, often marginal and rainfed or lightly irrigated systems. Used as the exposure layer for climate hazard, risk and adaptation assessment in ACASA"
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareachickpea",
+      "title": "Crop Area - Chickpea",
+      "description": "Spatial distribution of chickpea area (ha) in South Asia from crop statistics and gridded land-use information. The region's most widely grown rabi pulse, usually rainfed on residual soil moisture and sensitive to terminal heat and drought. Used as the exposure layer in ACASA."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareacotton",
+      "title": "Crop Area - Cotton",
+      "description": "Spatial distribution of cotton cultivated area (ha) in South Asia, derived from district crop statistics and gridded cropland data. Cotton is a kharif fibre crop grown under both rainfed and irrigated conditions, sensitive to heat, water deficit and untimely rainfall. Serves as the baseline exposure mask for ACASA cotton hazard and risk layers."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareagroundnut",
+      "title": "Crop Area - Groundnut",
+      "description": "Spatial distribution of groundnut (peanut) area (ha) in South Asia from crop statistics and gridded land-use data. An oilseed/legume grown mainly in kharif (largely rainfed) with some rabi/summer irrigated area, sensitive to drought and heat during pegging and pod filling. Used as the exposure layer in ACASA."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareajute",
+      "title": "Crop Area - Jute",
+      "description": "Spatial distribution of jute area (ha) in South Asia, derived from district crop statistics and gridded cropland data. A kharif bast-fibre crop concentrated in the Ganges-Brahmaputra delta region, sensitive to rainfall timing, flooding and water availability for retting. Serves as the baseline exposure layer in ACASA."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cparealentil",
+      "title": "Crop Area - Lentil",
+      "description": "Spatial distribution of lentil area (ha) in South Asia, derived from district crop statistics and gridded cropland data. A cool-season rabi pulse grown mostly rainfed or on residual moisture, exposed to terminal heat, drought and frost. Serves as the baseline exposure layer in ACASA."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareamaize",
+      "title": "Crop Area - Maize",
+      "description": "Spatial distribution of maize area (ha) grown in the kharif (monsoon) season in South Asia, from crop statistics combined with gridded land-use information. Mostly rainfed and exposed to heat, waterlogging, drought spells and erratic monsoon rainfall. Used as the exposure layer for ACASA maize risk assessment."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareamillet",
+      "title": "Crop Area - MIllet",
+      "description": "Spatial distribution of millet area (ha) in South Asia from district crop statistics and gridded land-use data. Climate-hardy cereals grown mainly rainfed in arid and semi-arid regions, still exposed to heat and rainfall variability. Used as the baseline exposure layer in ACASA."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareamustard",
+      "title": "Crop Area - Mustard",
+      "description": "Spatial distribution of mustard cultivated area (ha) in South Asia from district crop statistics and gridded land-use data. A key rabi oilseed, sensitive to terminal heat stress and frost. Serves as the exposure layer for ACASA mustard climate-risk analysis."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareapigeonpea",
+      "title": "Crop Area - Pigeonpea",
+      "description": "Spatial distribution of pigeonpea (arhar/tur) area (ha) in South Asia, derived from crop statistics and gridded cropland information. A long-duration kharif pulse largely grown rainfed by smallholders, exposed to drought, waterlogging and heat. Used as the baseline exposure layer in ACASA."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareapotato",
+      "title": "Crop Area - Potato",
+      "description": "Spatial distribution of potato area (ha) grown in the rabi (winter) season in South Asia, from crop statistics and gridded land-use information. Predominantly irrigated and sensitive to heat during tuber formation, frost and late blight-favourable weather. Used as the exposure layer in ACASA."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cparearice",
+      "title": "Crop Area - Rice",
+      "description": "Spatial distribution of rice area (ha) grown in the kharif (monsoon) season in South Asia, estimated by distributing district-level seasonal rice area shares over gridded cropland. South Asia is one of the world's largest rice-growing regions, spanning rainfed, irrigated and flood-prone systems. Used as the baseline exposure layer in ACASA."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareasorghum",
+      "title": "Crop Area - Sorghum",
+      "description": "Spatial distribution of sorghum area (ha) grown in the rabi (post-monsoon) season in South Asia, from district statistics combined with gridded land-use data. Typically grown on stored soil moisture in semi-arid regions, making it sensitive to water deficit and heat. Used as the exposure layer in ACASA."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareasoybean",
+      "title": "Crop Area - Soybean",
+      "description": "Spatial distribution of soybean area (ha) in South Asia, derived from district crop statistics and gridded cropland data. A kharif oilseed grown mostly rainfed (notably in central India), exposed to erratic monsoon rainfall, dry spells and waterlogging. Serves as the baseline exposure layer in ACASA."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/cpareawheat",
+      "title": "Crop Area - Wheat",
+      "description": "Spatial distribution of wheat cultivated area (ha) in South Asia, built from district-level crop statistics and gridded cropland data. A major rabi staple grown mostly under irrigation in the Indo-Gangetic Plain and vulnerable to terminal heat stress. Serves as the baseline exposure layer for ACASA wheat risk assessment."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/fldpaddy",
+      "title": "Flooded Paddy",
+      "description": "The Flooded Paddy layer represents paddy cultivation areas exhibiting standing water conditions during the 2025 crop season."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/lstday",
+      "title": "Land Surface Temperature - Day",
+      "description": "The Daytime Land Surface Temperature (LST Day) dataset provides monthly composite estimates of the Earth's surface temperature observed by the GCOM-C Second Generation Global Imager (SGLI) during its daytime overpass (approximately 10:00 AM local time). The data measure the radiometric temperature of the land surface rather than the near-surface air temperature, making them suitable for monitoring surface heating, urban heat islands, agricultural conditions, drought, and land-atmosphere interactions."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/lstnight",
+      "title": "Land Surface Temperature - Night",
+      "description": "The Nighttime Land Surface Temperature (LST Night) dataset provides monthly composite estimates of the Earth's surface temperature observed by the GCOM-C Second Generation Global Imager (SGLI) during its nighttime overpass (approximately 10:00 PM local time). Nighttime LST reflects surface cooling after sunset and is widely used for studying thermal inertia, heat retention, urban heat island intensity, vegetation stress, and climate variability."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/avgrelhumidity",
+      "title": "Avg. Rel. Humidity",
+      "description": "It expresses the ratio of actual atmospheric moisture to the maximum moisture the air can hold at a given temperature, presented as a percentage. Derived daily relative humidity is commonly used in agriculture, climate studies, human comfort assessment, and hydrological modeling."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/avgpressure",
+      "title": "Avg. Pressure",
+      "description": "It varies with elevation and weather systems and is provided as a spatially continuous daily mean value. Surface pressure is an essential variable for meteorological analysis, atmospheric circulation studies, and as an input for deriving other atmospheric parameters."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/avgtemperature",
+      "title": "Avg. Temperature",
+      "description": "It reflects near-surface atmospheric conditions rather than ground temperature."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/ndwi",
+      "title": "Normalized Difference Water Index (NDWI)",
+      "description": "NDWI highlights changes in leaf water content and vegetation moisture by contrasting near-infrared and shortwave-infrared reflectance. It is commonly used to assess drought stress, crop water conditions, and vegetation health. Lower NDWI values indicate water stress, while higher values reflect healthy, well-hydrated vegetation."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/savi",
+      "title": "Soil Adjusted Vegetation Index",
+      "description": "SAVI modifies NDVI by introducing a soil brightness correction factor, making it more reliable in regions with sparse vegetation or significant soil exposure. It reduces background soil influence and provides more accurate vegetation estimates during early crop growth stages or in arid and semi-arid environments."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/evi",
+      "title": "Enhanced Vegetation Index",
+      "description": "EVI enhances sensitivity to high-biomass regions by reducing atmospheric effects and canopy background noise. Unlike NDVI, EVI performs well in dense forests and crop fields where NDVI tends to saturate. It is commonly used for ecosystem productivity studies and advanced vegetation monitoring."
+    },
+    {
+      "rel": "child",
+      "href": "https://dicra.nabard.org/api-stac/collections/evidppd",
+      "title": "Enhanced Vegetation Index",
+      "description": "EVI DPPD (Positive and Negative Deviation from the Previous Decadal Period) measures the difference between current Enhanced Vegetation Index (EVI) values and the 10-year historical average for the same decadal period. EVI provides improved sensitivity to dense vegetation and minimizes atmospheric and soil background effects. Positive deviations indicate healthier and more productive vegetation than normal, while negative deviations may indicate vegetation stress, crop damage, reduced canopy development, or drought-related impacts. The dataset is useful for monitoring vegetation dynamics and ecosystem health."
+    },
+    {
+      "rel": "search",
+      "type": "application/geo+json",
+      "href": "https://dicra.nabard.org/api-stac/search",
+      "method": "GET"
+    },
+    {
+      "rel": "about",
+      "href": "https://dicra.nabard.org/api-stac/api.html",
+      "type": "text/html",
+      "title": "API Documentation"
+    }
+  ]
+}

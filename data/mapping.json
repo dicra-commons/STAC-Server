@@ -1,0 +1,799 @@
+{
+    "mappings": [
+        {
+            "state_id": "gujarat",
+            "category_id": "fire-events",
+            "folder_id": 171
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "lai",
+            "folder_id": 117
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "lst",
+            "folder_id": 119
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "lulc",
+            "folder_id": 151
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "ndvi",
+            "folder_id": 23
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "ndvi-dppd",
+            "folder_id": 115
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "ndwi",
+            "folder_id": 49
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "ndwi-dppd",
+            "folder_id": 116
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "no2",
+            "folder_id": 106
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "pm25",
+            "folder_id": 121
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "population",
+            "folder_id": 103
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "precipitation-monthly-avg",
+            "folder_id": 165
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "rwi",
+            "folder_id": 100
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "soc",
+            "folder_id": 36
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "ssm",
+            "folder_id": 120
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "temp-monthly-avg",
+            "folder_id": 158
+        },
+        {
+            "state_id": "gujarat",
+            "category_id": "warehouse",
+            "folder_id": 179
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "crop-intensity",
+            "folder_id": 132
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "crop-land",
+            "folder_id": 136
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "crop-stress",
+            "folder_id": 138
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "crop-type",
+            "folder_id": 134
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "fire-events",
+            "folder_id": 170
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "lai",
+            "folder_id": 28
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "lai-dppd",
+            "folder_id": 78
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "lst",
+            "folder_id": 59
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "lst-dppd",
+            "folder_id": 80
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "lulc",
+            "folder_id": 150
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "ndvi",
+            "folder_id": 22
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "ndvi-dppd",
+            "folder_id": 69
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "ndwi",
+            "folder_id": 67
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "ndwi-dppd",
+            "folder_id": 86
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "no2",
+            "folder_id": 84
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "no2-dppd",
+            "folder_id": 92
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "pm25",
+            "folder_id": 55
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "pm25-dppd",
+            "folder_id": 95
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "population",
+            "folder_id": 75
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "precipitation-monthly-avg",
+            "folder_id": 164
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "rwi",
+            "folder_id": 72
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "soc",
+            "folder_id": 35
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "ssm",
+            "folder_id": 63
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "ssm-dppd",
+            "folder_id": 89
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "temp-monthly-avg",
+            "folder_id": 157
+        },
+        {
+            "state_id": "jharkhand",
+            "category_id": "warehouse",
+            "folder_id": 178
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "fire-events",
+            "folder_id": 172
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "lai",
+            "folder_id": 30
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "lai-dppd",
+            "folder_id": 111
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "lst",
+            "folder_id": 60
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "lst-dppd",
+            "folder_id": 110
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "lulc",
+            "folder_id": 152
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "ndvi",
+            "folder_id": 24
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "ndvi-dppd",
+            "folder_id": 109
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "ndwi",
+            "folder_id": 68
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "ndwi-dppd",
+            "folder_id": 114
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "no2",
+            "folder_id": 104
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "pm25",
+            "folder_id": 56
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "pm25-dppd",
+            "folder_id": 113
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "population",
+            "folder_id": 101
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "precipitation-monthly-avg",
+            "folder_id": 166
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "rwi",
+            "folder_id": 98
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "soc",
+            "folder_id": 37
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "ssm",
+            "folder_id": 64
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "ssm-dppd",
+            "folder_id": 112
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "temp-monthly-avg",
+            "folder_id": 159
+        },
+        {
+            "state_id": "kerala",
+            "category_id": "warehouse",
+            "folder_id": 180
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "fire-events",
+            "folder_id": 169
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "lai",
+            "folder_id": 27
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "lai-dppd",
+            "folder_id": 146
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "lst",
+            "folder_id": 58
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "lst-dppd",
+            "folder_id": 147
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "lulc",
+            "folder_id": 149
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "ndvi",
+            "folder_id": 19
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "ndvi-dppd",
+            "folder_id": 142
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "ndwi",
+            "folder_id": 66
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "ndwi-dppd",
+            "folder_id": 143
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "no2",
+            "folder_id": 105
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "pm25",
+            "folder_id": 54
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "pm25-dppd",
+            "folder_id": 145
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "population",
+            "folder_id": 102
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "precipitation-monthly-avg",
+            "folder_id": 163
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "rwi",
+            "folder_id": 99
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "soc",
+            "folder_id": 34
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "ssm",
+            "folder_id": 62
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "ssm-dppd",
+            "folder_id": 144
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "temp-monthly-avg",
+            "folder_id": 156
+        },
+        {
+            "state_id": "maharashtra",
+            "category_id": "warehouse",
+            "folder_id": 177
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "crop-intensity",
+            "folder_id": 133
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "crop-land",
+            "folder_id": 137
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "crop-stress",
+            "folder_id": 139
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "crop-type",
+            "folder_id": 135
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "lai",
+            "folder_id": 21
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "lai-dppd",
+            "folder_id": 77
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "lst",
+            "folder_id": 43
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "lst-dppd",
+            "folder_id": 81
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "lulc",
+            "folder_id": 153
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "ndvi",
+            "folder_id": 20
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "ndvi-dppd",
+            "folder_id": 48
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "ndwi",
+            "folder_id": 44
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "ndwi-dppd",
+            "folder_id": 87
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "no2",
+            "folder_id": 83
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "no2-dppd",
+            "folder_id": 93
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "pm25",
+            "folder_id": 46
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "pm25-dppd",
+            "folder_id": 96
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "population",
+            "folder_id": 74
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "precipitation-monthly-avg",
+            "folder_id": 167
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "rwi",
+            "folder_id": 47
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "soc",
+            "folder_id": 38
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "ssm",
+            "folder_id": 45
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "ssm-dppd",
+            "folder_id": 90
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "temp-monthly-avg",
+            "folder_id": 160
+        },
+        {
+            "state_id": "odisha",
+            "category_id": "warehouse",
+            "folder_id": 181
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "crop-fire",
+            "folder_id": 141
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "crop-intensity",
+            "folder_id": 127
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "crop-land",
+            "folder_id": 128
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "crop-stress",
+            "folder_id": 130
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "crop-type",
+            "folder_id": 129
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "fire-events",
+            "folder_id": 140
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "lai",
+            "folder_id": 3
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "lai-dppd",
+            "folder_id": 13
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "lst",
+            "folder_id": 7
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "lst-dppd",
+            "folder_id": 15
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "lulc",
+            "folder_id": 123
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "ndvi",
+            "folder_id": 2
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "ndvi-dppd",
+            "folder_id": 11
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "ndwi",
+            "folder_id": 40
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "ndwi-dppd",
+            "folder_id": 125
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "no2",
+            "folder_id": 8
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "no2-dppd",
+            "folder_id": 16
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "pm25",
+            "folder_id": 9
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "pm25-dppd",
+            "folder_id": 17
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "population",
+            "folder_id": 42
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "precipitation-monthly-avg",
+            "folder_id": 161
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "rwi",
+            "folder_id": 41
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "soc",
+            "folder_id": 10
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "ssm",
+            "folder_id": 6
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "ssm-dppd",
+            "folder_id": 12
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "temp-monthly-avg",
+            "folder_id": 154
+        },
+        {
+            "state_id": "telangana",
+            "category_id": "warehouse",
+            "folder_id": 131
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "fire-events",
+            "folder_id": 168
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "lai",
+            "folder_id": 26
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "lai-dppd",
+            "folder_id": 76
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "lst",
+            "folder_id": 57
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "lst-dppd",
+            "folder_id": 79
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "lulc",
+            "folder_id": 148
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "ndvi",
+            "folder_id": 18
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "ndvi-dppd",
+            "folder_id": 70
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "ndwi",
+            "folder_id": 65
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "ndwi-dppd",
+            "folder_id": 85
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "no2",
+            "folder_id": 82
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "no2-dppd",
+            "folder_id": 91
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "pm25",
+            "folder_id": 53
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "pm25-dppd",
+            "folder_id": 94
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "population",
+            "folder_id": 73
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "precipitation-monthly-avg",
+            "folder_id": 162
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "rwi",
+            "folder_id": 71
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "soc",
+            "folder_id": 33
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "ssm",
+            "folder_id": 61
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "ssm-dppd",
+            "folder_id": 88
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "temp-montly-avg",
+            "folder_id": 155
+        },
+        {
+            "state_id": "uttarakhand",
+            "category_id": "warehouse",
+            "folder_id": 176
+        }
+    ]
+}
